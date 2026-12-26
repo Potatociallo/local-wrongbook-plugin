@@ -14,55 +14,20 @@
   },
   "dshGo": {
     "v": 1,
-    "title": {
-      "zh": "错题本",
-      "en": "Wrongbook"
-    },
+    "title": { "zh": "错题本", "en": "Wrongbook" },
     "icon": "book",
-    "wants": [
-      "message"
-    ],
+    "wants": ["message"],
     "assets": "assets",
+    "capabilities": ["files"],
     "contributes": {
       "message.actions": [
-        {
-          "id": "save-message",
-          "label": {
-            "zh": "存进错题本",
-            "en": "Save to book"
-          },
-          "icon": "bookmark"
-        }
+        { "id": "save-message", "label": { "zh": "存进错题本", "en": "Save to book" }, "icon": "bookmark" }
       ],
       "composer.actions": [
-        {
-          "id": "open-wrongbook",
-          "label": {
-            "zh": "错题本",
-            "en": "Wrongbook"
-          },
-          "icon": "book",
-          "effect": {
-            "type": "open",
-            "page": "panel:wrongbook"
-          }
-        }
+        { "id": "open-wrongbook", "label": { "zh": "错题本", "en": "Wrongbook" }, "icon": "book", "effect": { "type": "open", "page": "panel:wrongbook" } }
       ],
       "panels": [
-        {
-          "id": "wrongbook",
-          "title": {
-            "zh": "错题本",
-            "en": "Wrongbook"
-          },
-          "icon": "book",
-          "placement": [
-            "features",
-            "session.tab",
-            "chat.panel"
-          ],
-          "presentation": "page"
-        }
+        { "id": "wrongbook", "title": { "zh": "错题本", "en": "Wrongbook" }, "icon": "book", "placement": ["features", "session.tab", "chat.panel"], "presentation": "page" }
       ]
     }
   }
