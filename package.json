@@ -1,0 +1,69 @@
+{
+  "name": "local-wrongbook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "错题本",
+      "en": "Wrongbook"
+    },
+    "icon": "book",
+    "wants": [
+      "message"
+    ],
+    "assets": "assets",
+    "contributes": {
+      "message.actions": [
+        {
+          "id": "save-message",
+          "label": {
+            "zh": "存进错题本",
+            "en": "Save to book"
+          },
+          "icon": "bookmark"
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "open-wrongbook",
+          "label": {
+            "zh": "错题本",
+            "en": "Wrongbook"
+          },
+          "icon": "book",
+          "effect": {
+            "type": "open",
+            "page": "panel:wrongbook"
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": "wrongbook",
+          "title": {
+            "zh": "错题本",
+            "en": "Wrongbook"
+          },
+          "icon": "book",
+          "placement": [
+            "features",
+            "session.tab",
+            "chat.panel"
+          ],
+          "presentation": "page"
+        }
+      ]
+    }
+  }
+}
